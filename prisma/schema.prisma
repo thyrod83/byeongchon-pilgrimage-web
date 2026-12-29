@@ -1,0 +1,82 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Reservation {
+  id              Int      @id @default(autoincrement())
+  reservationCode String   @unique
+  visitType       String   // "INDIVIDUAL" | "GROUP"
+  visitDate       String   // "YYYY-MM-DD"
+  timeSlot        String   // "10:00" | "11:30" | "14:00" | "15:30"
+  visitorCount    Int
+  leaderName      String
+  leaderPhone     String
+  leaderEmail     String?
+  organization    String?
+  needDocent      Boolean  @default(false)
+  needWorshipRoom Boolean  @default(false)
+  needCafeteria   Boolean  @default(false)
+  hasLargeBus     Boolean  @default(false)
+  busCount        Int      @default(0)
+  prayerRequest   String?
+  status          String   @default("CONFIRMED") // "CONFIRMED" | "CANCELLED"
+  cancelReason    String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@index([visitDate, timeSlot])
+  @@index([leaderPhone])
+}
+
+model BlockedDate {
+  id             Int      @id @default(autoincrement())
+  date           String   @unique // "YYYY-MM-DD"
+  reason         String
+  isClosedAllDay Boolean  @default(true)
+  createdAt      DateTime @default(now())
+}
+
+model Review {
+  id           Int      @id @default(autoincrement())
+  authorName   String
+  organization String?
+  tag          String   // "개인" | "단체" | "청년부" | "가족" | "목회자"
+  visitDate    String?
+  title        String
+  content      String
+  imageUrls    String   @default("[]") // JSON array string
+  amenCount    Int      @default(0)
+  passwordHash String
+  isFeatured   Boolean  @default(false)
+  createdAt    DateTime @default(now())
+
+  @@index([tag])
+  @@index([createdAt])
+}
+
+model Guestbook {
+  id           Int      @id @default(autoincrement())
+  authorName   String
+  organization String?
+  message      String
+  amenCount    Int      @default(0)
+  createdAt    DateTime @default(now())
+
+  @@index([createdAt])
+}
+
+model Notice {
+  id        Int      @id @default(autoincrement())
+  category  String   // "휴관안내" | "특별순례" | "일반공지"
+  title     String
+  content   String
+  isPinned  Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  @@index([isPinned, createdAt])
+}
