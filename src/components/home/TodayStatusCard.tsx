@@ -158,7 +158,7 @@ export function TodayStatusCard({ initialData }: { initialData: TodayApiResponse
         <div className="mt-5 flex flex-wrap items-center justify-between gap-2 text-xs text-ink-muted">
           <p className="inline-flex items-center gap-1.5">
             <Info className="w-3.5 h-3.5 text-bronze shrink-0" />
-            화요일~토요일 운영 · 10인 이상 단체 및 해설사 동행 방문은 사전 예약을 권장합니다.
+            안내 시간: 화요일~토요일 오전 9:00 ~ 오후 5:00 (주일·월요일 휴관) · 10인 이상 단체 및 해설사 동행 방문은 사전 예약을 권장합니다.
           </p>
           <Link href="/guide" className="text-olive font-medium hover:underline">
             관람 코스 및 휴관 안내 보기 →

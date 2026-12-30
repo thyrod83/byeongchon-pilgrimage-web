@@ -28,12 +28,12 @@ export const SITE_CONFIG = {
     lng: 127.0372,
   },
   contact: {
-    mainPhone: "041-735-0066",
-    pilgrimageDirectPhone: "010-6619-5092",
+    mainPhone: "010-9787-6308",
+    pilgrimageDirectPhone: "010-9787-6308",
     pilgrimageManager: "순례 안내 담당 교역자",
     email: "pilgrimage@byeongchon.or.kr",
-    officeHours: "화요일 ~ 토요일 09:30 ~ 17:00 (점심시간 12:30 ~ 13:30)",
-    closedNotice: "매주 월요일 · 주일(일요일) 기념관 정기 휴관 (주일 예배 참석은 별도 환영)",
+    officeHours: "화요일 ~ 토요일 오전 09:00 ~ 오후 17:00 (주일·월요일 휴관)",
+    closedNotice: "매주 주일(일요일) · 월요일 기념관 정기 휴관 (주일 예배 참석은 별도 환영)",
   },
   links: {
     mainWebsite: "https://byeongchon.example.org",

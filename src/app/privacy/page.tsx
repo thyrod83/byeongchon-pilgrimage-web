@@ -66,8 +66,7 @@ export default function PrivacyPage() {
                 <strong>담당 부서:</strong> {SITE_CONFIG.churchName} 사무실 ({SITE_CONFIG.contact.pilgrimageManager})
               </p>
               <p>
-                <strong>전화번호:</strong> {SITE_CONFIG.contact.mainPhone} / 직통{" "}
-                {SITE_CONFIG.contact.pilgrimageDirectPhone}
+                <strong>전화번호:</strong> {SITE_CONFIG.contact.pilgrimageDirectPhone}
               </p>
               <p>
                 <strong>주소:</strong> {SITE_CONFIG.address.road}

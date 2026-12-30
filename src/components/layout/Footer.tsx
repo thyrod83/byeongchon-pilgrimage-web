@@ -71,16 +71,7 @@ export function Footer() {
               <Phone className="w-4 h-4 mt-1 shrink-0 text-bronze" />
               <div className="space-y-1">
                 <p>
-                  <span className="text-[#A8A095] mr-2">교회사무실</span>
-                  <a
-                    href={`tel:${SITE_CONFIG.contact.mainPhone}`}
-                    className="hover:text-white underline-offset-4 hover:underline"
-                  >
-                    {SITE_CONFIG.contact.mainPhone}
-                  </a>
-                </p>
-                <p>
-                  <span className="text-[#A8A095] mr-2">순례 담당 직통</span>
+                  <span className="text-[#A8A095] mr-2">순례 안내 · 예약 문의</span>
                   <a
                     href={`tel:${SITE_CONFIG.contact.pilgrimageDirectPhone}`}
                     className="font-medium text-white underline-offset-4 hover:underline"
