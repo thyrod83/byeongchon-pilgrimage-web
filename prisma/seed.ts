@@ -118,7 +118,7 @@ async function main() {
           title: "목회의 초심을 회복한 고요한 오후의 기도",
           content:
             "새해 목회 계획을 세우기 전 홀로 조용히 병촌을 찾았습니다. 오후 햇살이 비추는 본당 끝자리에 앉아 한 시간 가까이 침묵 기도를 드리며, 주님께서 내게 맡기신 양 떼를 어떤 마음으로 섬겨야 하는지 다시 깊이 묻고 답을 얻었습니다.\n\n지치고 분주한 모든 목회자들과 성도님들께 꼭 한 번 걸어보시길 권하고 싶은 영성의 땅입니다.",
-          imageUrls: JSON.stringify(["/images/hero-sanctuary.jpg"]),
+          imageUrls: JSON.stringify(["/images/memorial-interior.jpg"]),
           amenCount: 24,
           passwordHash: hashPassword("1234"),
           isFeatured: true,

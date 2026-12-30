@@ -293,6 +293,16 @@ export function GuideInteractive() {
                     {SITE_CONFIG.address.navKeyword}
                   </p>
                 </div>
+                <div className="rounded-2xl overflow-hidden border border-stone-border bg-canvas">
+                  <img
+                    src="/images/hero-sanctuary.jpg"
+                    alt="병촌성결교회 본당 진입로 및 앞마당 주차장"
+                    className="w-full h-48 sm:h-52 object-cover"
+                  />
+                  <p className="px-4 py-2.5 text-xs text-ink-muted bg-surface/70 border-t border-stone-border">
+                    병촌성결교회 정문 앞 진입로 및 무료 주차장 전경
+                  </p>
+                </div>
                 <ul className="space-y-2.5 list-disc pl-5">
                   <li>
                     <strong className="text-ink">호남고속도로 논산IC 출발:</strong> 논산 시내·성동면 방면으로 약 20분 소요됩니다.
@@ -337,6 +347,16 @@ export function GuideInteractive() {
                       마을 안쪽 좁은 농로로 안내되는 경우가 있어, 반드시 <strong>성동면 금백로 큰길(성동면 행정복지센터 방면)</strong>을 경유하여 병촌길 주 진입로로 들어오시기 바랍니다.
                     </p>
                   </div>
+                </div>
+                <div className="rounded-2xl overflow-hidden border border-stone-border bg-canvas">
+                  <img
+                    src="/images/bus-parking.jpg"
+                    alt="병촌성결교회 앞마당 45인승 대형 순례버스 주차 모습"
+                    className="w-full h-52 sm:h-60 object-cover"
+                  />
+                  <p className="px-4 py-2.5 text-xs text-ink-muted bg-surface/70 border-t border-stone-border">
+                    교회 앞마당 및 순교기념탑 인근 대형 순례버스 주차 및 승·하차 구역 실제 모습
+                  </p>
                 </div>
                 <ul className="space-y-2.5 list-disc pl-5">
                   <li>

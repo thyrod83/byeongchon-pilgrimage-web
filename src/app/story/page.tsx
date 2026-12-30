@@ -74,6 +74,17 @@ export default function StoryPage() {
               살아갈 것인가&rdquo;를 조용하지만 깊이 묻고 있습니다.
             </p>
 
+            <figure className="rounded-2xl overflow-hidden border border-stone-border bg-white shadow-xs">
+              <img
+                src="/images/history-archive.jpg"
+                alt="옛 병촌성결교회 예배당과 성도들의 역사 기록 사진"
+                className="w-full h-auto object-cover"
+              />
+              <figcaption className="px-4 py-3 bg-surface/70 text-xs text-ink-muted border-t border-stone-border">
+                역사 기록 사진 · 옛 병촌성결교회 예배당 앞에서 함께한 성도들
+              </figcaption>
+            </figure>
+
             <blockquote className="rounded-2xl bg-surface border-l-4 border-burgundy p-5 mt-4">
               <p className="font-serif-kr text-base text-ink leading-relaxed">
                 &ldquo;네가 죽도록 충성하라 그리하면 내가 생명의 관을 네게 주리라&rdquo;

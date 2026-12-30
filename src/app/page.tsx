@@ -121,12 +121,12 @@ export default async function HomePage() {
       {/* HERO SECTION */}
       <section className="relative overflow-hidden bg-[#1E1C19] text-white">
         <div
-          className="absolute inset-0 bg-cover bg-center scale-[1.01]"
+          className="absolute inset-0 bg-cover bg-[center_32%] scale-[1.01]"
           style={{ backgroundImage: "url('/images/hero-sanctuary.jpg')" }}
           aria-hidden="true"
         />
         <div
-          className="absolute inset-0 bg-gradient-to-b from-[#1B1916]/75 via-[#1B1916]/60 to-[#1B1916]/85"
+          className="absolute inset-0 bg-gradient-to-b from-[#1B1916]/72 via-[#1B1916]/58 to-[#1B1916]/86"
           aria-hidden="true"
         />
 
@@ -251,34 +251,53 @@ export default async function HomePage() {
           </div>
 
           <div className="lg:col-span-6 grid grid-cols-2 gap-4">
-            <div className="space-y-4">
-              <div className="overflow-hidden rounded-2xl border border-stone-border bg-white shadow-xs">
-                <img
-                  src="/images/memorial-hall.jpg"
-                  alt="66인 순교 및 안보기념관 전경"
-                  className="w-full h-52 object-cover"
-                />
-                <div className="p-3.5">
-                  <p className="font-serif-kr text-sm font-semibold text-ink">
-                    66인 순교 및 안보기념관
-                  </p>
-                  <p className="text-xs text-ink-muted mt-0.5">역사 자료 · 영상실 관람</p>
-                </div>
+            <div className="overflow-hidden rounded-2xl border border-stone-border bg-white shadow-xs">
+              <img
+                src="/images/memorial-hall.jpg"
+                alt="66인 순교 및 안보기념관 전경"
+                className="w-full h-44 sm:h-48 object-cover"
+              />
+              <div className="p-3.5">
+                <p className="font-serif-kr text-sm font-semibold text-ink">
+                  66인 순교 및 안보기념관
+                </p>
+                <p className="text-xs text-ink-muted mt-0.5">역사 전시 · 영상 관람</p>
               </div>
             </div>
-            <div className="space-y-4 pt-6">
-              <div className="overflow-hidden rounded-2xl border border-stone-border bg-white shadow-xs">
-                <img
-                  src="/images/martyr-monument.jpg"
-                  alt="66인 순교기념탑"
-                  className="w-full h-52 object-cover"
-                />
-                <div className="p-3.5">
+            <div className="overflow-hidden rounded-2xl border border-stone-border bg-white shadow-xs">
+              <img
+                src="/images/martyr-monument.jpg"
+                alt="66인 순교기념탑"
+                className="w-full h-44 sm:h-48 object-cover"
+              />
+              <div className="p-3.5">
+                <p className="font-serif-kr text-sm font-semibold text-ink">
+                  66인 순교기념탑
+                </p>
+                <p className="text-xs text-ink-muted mt-0.5">참배 · 필그림 쉼터</p>
+              </div>
+            </div>
+            <div className="col-span-2 overflow-hidden rounded-2xl border border-stone-border bg-white shadow-xs">
+              <img
+                src="/images/memorial-interior.jpg"
+                alt="66인 순교자 추모실 내부"
+                className="w-full h-44 sm:h-52 object-cover"
+              />
+              <div className="p-3.5 flex items-center justify-between gap-2">
+                <div>
                   <p className="font-serif-kr text-sm font-semibold text-ink">
-                    순교기념탑 · 추모 동산
+                    66인 순교자 추모실
                   </p>
-                  <p className="text-xs text-ink-muted mt-0.5">66인 명단 참배 및 묵상</p>
+                  <p className="text-xs text-ink-muted mt-0.5">
+                    66인의 이름이 새겨진 원형 추모 공간에서 드리는 침묵 기도
+                  </p>
                 </div>
+                <Link
+                  href="/story#heritage"
+                  className="text-xs font-semibold text-olive hover:underline shrink-0"
+                >
+                  유적 더 보기 →
+                </Link>
               </div>
             </div>
           </div>
